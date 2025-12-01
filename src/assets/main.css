@@ -1,0 +1,50 @@
+:root {
+  --color-primario: #1976d2; 
+  --color-secundario: #64b5f6; 
+  --color-fondo: #e3f2fd; 
+  --color-texto: #0d47a1; 
+}
+
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  background-color: var(--color-primario);
+  color: white;
+}
+
+.card h5 {
+  font-weight: bold;
+}
+
+.btn,
+.btn-outline-secondary {
+  border-radius: 8px;
+}
+
+.navbar {
+  background-color: var(--color-primario);
+}
+
+.navbar .nav-link,
+.navbar-brand {
+  color: white;
+}
+
+.navbar .nav-link.router-link-exact-active {
+  color: var(--color-secundario);
+}
+
+.detalle-card {
+  background-color: var(--color-secundario);
+  padding: 1rem;
+  border-radius: 10px;
+  color: white;
+  max-width: 600px;
+  margin: auto;
+}
+
+
